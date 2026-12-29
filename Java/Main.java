@@ -99,8 +99,25 @@ public class Main {
         blueEyesCommon.addQuantity(0);
         blueEyesCommon.addQuantity(-2);
 
+        blueEyesCommon.removeQuantity(5);
+        blueEyesCommon.addQuantity(2);
+
+        System.out.println("\n--- Removal Tests ---");
+
+        blueEyesCommon.removeQuantity(1);
+        blueEyesCommon.displayItem();
+
+        blueEyesCommon.removeQuantity(5);
+        blueEyesCommon.displayItem();
+
+        blueEyesCommon.removeQuantity(-1);
+        blueEyesCommon.displayItem();
+
+        blueEyesCommon.addQuantity(2);
+        blueEyesCommon.displayItem();
+
         System.out.println("\n--- After Quantity Tests ---");
         blueEyesCommon.displayItem();
-        
+
     }
 }

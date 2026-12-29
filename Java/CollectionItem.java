@@ -40,6 +40,21 @@ public class CollectionItem {
         }
 
 }
+    /**
+ * Decreases the quantity of cards owned without going below zero.
+ *
+ * @param amount the number of copies to remove;
+ *               must be greater than zero
+ *               and may exceed the available quantity
+ */
+    public void removeQuantity(int amount) {
+        if (amount <= 0) {
+            System.out.println("Invalid amount!");
+        } else if (amount >= quantity) {
+            quantity = 0;
+        }else { 
+            quantity -= amount;
+        }
 
-
+}
 }
