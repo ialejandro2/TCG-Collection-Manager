@@ -94,5 +94,13 @@ public class Main {
 
         System.out.println("\n--- Blue-Eyes Ultra Rare ---");
         blueEyesUltraRare.displayItem();
+
+        blueEyesCommon.addQuantity(1);
+        blueEyesCommon.addQuantity(0);
+        blueEyesCommon.addQuantity(-2);
+
+        System.out.println("\n--- After Quantity Tests ---");
+        blueEyesCommon.displayItem();
+        
     }
 }

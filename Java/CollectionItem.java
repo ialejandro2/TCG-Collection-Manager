@@ -26,17 +26,17 @@ public class CollectionItem {
 
     }
 
+    /**
+     * Increases the quantity of cards owned.
+     *
+     * @param amount the number of copies to add;
+     *               must be greater than zero
+     */
     public void addQuantity(int amount) {
-
-        // Your code goes here
-        if (/* Your condition */) {
-
-            // Increase quantity
-
+        if (amount > 0) {
+           quantity += amount;
         } else {
-
             System.out.println("Invalid amount!");
-
         }
 
 }
